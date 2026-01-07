@@ -172,3 +172,123 @@ nav{
   font-size: 16px;
   color: #757575;
 }
+
+#resume-main{
+
+}
+#resume-main .resume-heading{
+
+
+  font-size: 20px;
+  font-weight: 0 ,bold;
+  padding: 113px 572px;
+}
+
+#resume-main .resume-selector{
+
+  display: flex;
+  justify-content: center;
+    margin: 20px 71px 30px 230px;
+
+}
+
+.resume-selector{
+  gap: 24px;
+  margin: 113px auto;
+}
+.selector-one .one-items{
+  gap: 30px 47px 50px 230px;
+}
+#resume-main .resume-selector .selector-one .one-items h1{
+  margin-bottom: 30px;
+  font-size: 30px;
+  font-weight:bold;
+  color: #474747;
+  max-width: 511px;
+
+
+
+}
+.one-items h2{
+   margin-bottom: 10px;
+  font-size: 25px;
+  font-weight:bold;
+  color: #474747;
+
+}
+.one-items h3{
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #757575;
+
+}
+.one-items p{
+  font-size: 16px;
+  line-height: 28px;
+  color: #757575;
+  margin: 0 auto;
+}
+.down_div {
+  
+  text-align: center;
+}
+
+footer{
+  margin-top: 130px;
+  background-color: #FFF8F3;
+  padding: 130px 0;
+}
+footer .footer-container{
+  width: 50%;
+  max-width: 1149px;
+  margin: 0 auto;
+  display: flex;
+  gap: 116px;
+}
+.footer-container .social{
+  max-width: 562px;
+}
+
+.footer-container h2{
+
+  font-weight: bold;
+  font-size: 35px;
+  margin-bottom: 20px;
+  color: #181818;
+}
+
+
+.forms .texts input{
+  width: 461px;
+
+  padding: 18px 31px;
+  margin-bottom: 24px;
+  border: none;
+  border-radius: 5px;
+  color: #757575;
+
+
+}
+.forms .mail input{
+  width: 461px;
+
+  padding: 18px 31px;
+  margin-bottom: 24px;
+  border: none;
+  border-radius: 5px;
+  color: #757575;
+
+
+}
+.forms .area textarea{
+  width: 461px;
+
+  padding: 18px 31px;
+  margin-bottom: 24px;
+  border: none;
+  border-radius: 5px;
+  color: #757575;
+
+
+}
